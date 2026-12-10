@@ -7,10 +7,6 @@
 <h1 align="center">Hey there, I'm Miraç! 👋</h1>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=A78BFA&center=true&vCenter=true&width=650&lines=AI+Developer+%F0%9F%A4%96;Creative+Thinker+%F0%9F%92%A1;Building+Ideas+Into+Reality+%F0%9F%9A%80;Code.+Create.+Repeat.+%E2%9C%A8" alt="Animated introduction"/>
-</p>
-
-<p align="center">
   <strong>AI Developer | Creative Thinker | Lifelong Learner</strong>
 </p>
 
