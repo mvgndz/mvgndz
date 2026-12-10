@@ -1,5 +1,4 @@
 
-<!-- PROFILE: MUHAMMET MIRAC GUNDUZ -->
 
 <p align="center">
   <img src="./assets/profile-banner.png" width="100%" alt="Muhammet Miraç Gündüz - AI Developer"/>
