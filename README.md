@@ -1,12 +1,6 @@
-## Hi there 👋
-
-<!--
-**mvgndz/mvgndz** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
 \<!-- ======================================= -->
 
-\<!-- MIRAC GUNDUZ | GITHUB PROFILE -->
+\<!-- MUHAMMET MIRAC GUNDUZ | GITHUB PROFILE -->
 
 \<!-- ======================================= -->
 
@@ -118,13 +112,3 @@ I believe the best ideas sometimes come when you step away from the keyboard.
 \<p align="center">
 &#x20; \<img src="[https://capsule-render.vercel.app/api?type=waving&color=8B5CF6&height=100&section=footer](https://capsule-render.vercel.app/api?type=waving\&color=8B5CF6\&height=100\&section=footer)" width="100%" alt="Purple footer"/>
 \</p>
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
